@@ -63,14 +63,17 @@
         </div>
 
         <div class="actions-center">
+        
           <button
-            id="run-surprise-btn"
-            type="button"
-            class="btn btn-primary"
-            data-go="question"
-          >
-            run_surprise(); →
+  id="run-surprise-btn"
+  type="button"
+  class="btn btn-primary"
+  data-go="question"
+  onclick="document.querySelectorAll('.screen').forEach(s=>s.classList.remove('is-active'));document.getElementById('screen-question').classList.add('is-active');"
+>
+  run_surprise(); →
           </button>
+          
         </div>
       </article>
     </section>
