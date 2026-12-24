@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Merry Christmas, Parul Ma'am | PPS (C Programming)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="binary-rain" aria-hidden="true"></canvas>
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <span class="dot red"></span>
+      <span class="dot amber"></span>
+      <span class="dot green"></span>
+      <span class="topbar-path">gec-bharatpur/section-b/christmas-2026/parul-maam.c</span>
+    </div>
+  </header>
+
+  <main class="app-shell">
+    <!-- 1. INTRO -->
+    <section id="screen-intro" class="screen is-active" aria-label="Introduction">
+      <article class="card hero-card">
+        <div class="badge-row">
+          <span class="chip">PPS · C Programming</span>
+          <span class="chip chip-gold">Merry Christmas 2026</span>
+        </div>
+
+        <h1 class="display-title">Merry Christmas, Parul Ma'am</h1>
+        <p class="subtitle">
+          A small, respectful tribute from <strong>Prince Kumar</strong> (B.Tech CSE, Section B · Government Engineering College, Bharatpur)
+        </p>
+
+        <div class="code-banner" aria-hidden="true">
+          <span class="kw">#include</span> <span class="str">&lt;gratitude.h&gt;</span><br />
+          <span class="kw">int</span> <span class="fn">main</span>(<span class="kw">void</span>) {
+          <span class="fn">printf</span>(<span class="str">"Thank you for teaching us how to think.\n"</span>);
+          <span class="kw">return</span> <span class="num">0</span>; }
+        </div>
+
+        <div class="prose-box">
+          <p>
+            Ma'am, every software engineer remembers the professor who taught them how to break an
+            intimidating problem into clean, logical steps. Teaching Programming for Problem Solving
+            is never just about loops, pointers, or semicolons—it is about building calm clarity
+            when the code fails to compile and teaching students not to give up until the logic
+            holds true.
+          </p>
+          <p>
+            Thank you for the patience, structure, and genuine care you bring into every lecture
+            and lab. You are truly one of my favourite teachers, and we are proud to learn under
+            your guidance. Wishing you and your family a joyful, peaceful Christmas filled with
+            good health, warm memories, and zero bugs in the year ahead.
+          </p>
+        </div>
+
+        <div class="actions-center">
+          <button
+            id="run-surprise-btn"
+            type="button"
+            class="btn btn-primary"
+            data-go="question"
+          >
+            run_surprise(); →
+          </button>
+        </div>
+      </article>
+    </section>
+
+    <!-- 2. PLAYFUL MID-TERM II QUESTION -->
+    <section id="screen-question" class="screen" aria-label="Mid-Term II Question">
+      <article class="card center-card">
+        <p class="eyebrow">// Runtime Prompt · One Honest Question</p>
+        <h2 class="display-title">So Ma'am, will you increase my Mid-Term II marks?</h2>
+        <p id="q-reaction" class="reaction-text">
+          Choose wisely, Ma'am — the compiler keeps leaning toward <code>YES</code>.
+        </p>
+
+        <div class="btn-stage">
+          <button id="yes-btn" type="button" class="btn btn-yes">YES</button>
+          <button id="no-btn" type="button" class="btn btn-no">NO</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- 3. AFTER YES REFLECTION -->
+    <section id="screen-after-yes" class="screen" aria-label="Reflection">
+      <article class="card center-card">
+        <p class="eyebrow">// stdout: honest_reflection</p>
+        <h2 class="display-title">Thank you, Ma'am — and to be completely honest...</h2>
+
+        <div class="prose-box">
+          <p>
+            I know my marks depend entirely on me—on how much I practiced, how carefully I traced
+            each dry run, and what I actually wrote in the exam. I would never expect a free mark
+            without earning it.
+          </p>
+          <p>
+            What genuinely matters is that you gave your absolute best for all of us students,
+            explaining difficult concepts again and again with patience. That effort means far more
+            than any number on a marksheet.
+          </p>
+        </div>
+
+        <div class="actions-center">
+          <button type="button" class="btn btn-primary" data-go="hub">Open Gift Modules →</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- 4. GIFT MODULES HUB -->
+    <section id="screen-hub" class="screen" aria-label="Gift Modules">
+      <div class="section-head">
+        <p class="eyebrow">// select_module()</p>
+        <h2 class="display-title">Your Christmas Gift Boxes</h2>
+        <p class="subtitle">Two handcrafted modules — one note of gratitude and one serious C challenge.</p>
+      </div>
+
+      <div class="hub-grid">
+        <button type="button" class="gift-card" data-go="appreciation">
+          <span class="gift-badge">Gift 01</span>
+          <span class="gift-icon">💻</span>
+          <span class="gift-title">thank_you.c</span>
+          <span class="gift-sub">A personal tribute to your teaching, patience, and impact on our future</span>
+        </button>
+
+        <button type="button" class="gift-card" data-go="quiz">
+          <span class="gift-badge gift-badge-gold">Gift 02 · 10 Questions</span>
+          <span class="gift-icon">{ }</span>
+          <span class="gift-title">Systems-Level C Quiz</span>
+          <span class="gift-sub">10 rigorous ISO C, memory, pointer &amp; complexity questions with explanations</span>
+        </button>
+      </div>
+
+      <div class="actions-center">
+        <button type="button" class="btn btn-ghost" data-go="intro">← cd .. (Back to Greeting)</button>
+      </div>
+    </section>
+
+    <!-- 5. GIFT 1: APPRECIATION -->
+    <section id="screen-appreciation" class="screen" aria-label="Appreciation">
+      <article class="card hero-card">
+        <p class="eyebrow">/* Gift 01 · Appreciation */</p>
+        <h2 class="display-title">Thank You for Building Our Foundations</h2>
+
+        <div class="prose-box">
+          <p>
+            When we first stared at pointers, arrays, recursion, and memory addresses, everything
+            looked intimidating. Through your calm explanations and steady encouragement in the lab,
+            you turned confusion into curiosity and helped us think like real engineers—one line at
+            a time.
+          </p>
+          <p>
+            The discipline you teach—checking edge cases, tracing logic cleanly, and respecting
+            fundamentals—will stay with us far beyond the first semester. We are genuinely proud to
+            be your students.
+          </p>
+          <p class="wish-line">
+            May this Christmas bring you and your entire family deep peace, laughter around the
+            table, good health, and a bright, fulfilling 2027 ahead.
+          </p>
+        </div>
+
+        <div class="actions-center">
+          <button type="button" class="btn btn-primary" data-go="quiz">Try the 10-Question Quiz →</button>
+          <button type="button" class="btn btn-ghost" data-go="hub">← Back to Gift Boxes</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- 6. GIFT 2: 10-QUESTION MIT-LEVEL C QUIZ -->
+    <section id="screen-quiz" class="screen" aria-label="Systems-Level C Quiz">
+      <article class="card hero-card">
+        <div class="quiz-header">
+          <div>
+            <p class="eyebrow left">/* Gift 02 · Hard Mode · ISO C */</p>
+            <h2 class="display-title left">Systems-Level C Quiz (10 Questions)</h2>
+          </div>
+          <div class="progress-pill" id="quiz-progress">0 / 10 answered</div>
+        </div>
+
+        <p class="quiz-intro">
+          Designed with respect for an experienced professor — covers ISO C type rules, sequence points,
+          pointer arithmetic, storage duration, ABI details, and algorithmic complexity.
+        </p>
+
+        <div id="quiz-container"></div>
+
+        <div class="actions-center">
+          <button type="button" class="btn btn-primary" id="submit-quiz">Compile &amp; Evaluate Score</button>
+          <button type="button" class="btn btn-ghost" id="reset-quiz">Reset Quiz</button>
+          <button type="button" class="btn btn-ghost" data-go="hub">← Back to Gift Boxes</button>
+        </div>
+
+        <div id="quiz-score-card" class="score-card" hidden>
+          <div class="score-big" id="quiz-score-value">0 / 10</div>
+          <p class="score-msg" id="quiz-score-msg"></p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <code>return 0;</code> &nbsp;·&nbsp; Made with respect by Prince Kumar · B.Tech CSE (Section B), GEC Bharatpur · Merry Christmas 2026
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
